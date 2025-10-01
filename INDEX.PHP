@@ -24,7 +24,7 @@
     <div class="container text-center">
         <div class="card shadow-lg border-0 p-5 bg-light">
             <div class="card-body">
-                <h1 class="mb-4 text-primary">📋 Tabla de CRUD</h1>
+                <h1 class="mb-4 text-primary">📋 Versión 2 - CRUD Mejorado</h1>
                 <p class="lead text-muted">Bienvenido, selecciona una opción para comenzar:</p>
                 <div class="d-flex justify-content-center gap-3 mt-4">
                     <a href="listar.php" class="btn btn-dark btn-lg">📑 Listar registros</a>
