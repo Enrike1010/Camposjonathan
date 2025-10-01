@@ -23,7 +23,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <title>Actualizar version 2</title>
+    <title>Actualizar version 3</title>
 </head>
 <body>
     <h2>Actualizar Persona</h2>
